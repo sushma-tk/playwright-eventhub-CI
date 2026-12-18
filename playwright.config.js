@@ -16,7 +16,7 @@ export default defineConfig({
     baseURL: 'https://eventhub.rahulshettyacademy.com',
     headless: true,
     screenshot: 'only-on-failure',
-    trace: process.env.CI ? 'off' : 'retain-on-failure',
+    trace: 'retain-on-failure',
   },
 
   projects: [
