@@ -34,3 +34,11 @@ jobs:
         env:               # gives my secrets to the tests
           EVENTHUB_EMAIL: ${{ secrets.EVENTHUB_EMAIL }}
           EVENTHUB_PASSWORD: ${{ secrets.EVENTHUB_PASSWORD }}
+
+      - name: Upload report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v5
+        with:
+          name: playwright-report
+          path: playwright-report/
+          retention-days: 3
