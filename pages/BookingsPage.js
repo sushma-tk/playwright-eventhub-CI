@@ -11,7 +11,7 @@ export class BookingsPage {
   async setToken(token) {
     await this.page.addInitScript(value => {
       window.localStorage.setItem('eventhub_token', value);
-    }, token1);
+    }, token);
   }
 
   async goTo() {
